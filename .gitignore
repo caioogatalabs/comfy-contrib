@@ -1,0 +1,22 @@
+# Upstream fork — has its own git repo, not committed here
+ComfyUI_frontend/
+
+# Node
+node_modules/
+.pnpm-store/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Build/temp
+dist/
+*.log
+.cache/
